@@ -23,8 +23,8 @@
 
 <!-- WakaTime & Top Languages (Migrated to GitHub Stats Extended) -->
 <p align="center">
-<img align="center" height="190" src="https://github-stats-extended.vercel.app/api/wakatime?username=Xiaoheizi2023&theme=transparent&hide_border=true&layout=compact&langs_count=22&range=all_time" alt="Xiaoheizi2023 WakaTime Stats" />
-<img align="center" height="190" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BBBQL2021&theme=transparent&hide_border=true&layout=donut-vertical&langs_count=6" alt="BBBQL2021 Top Languages" />
+<img align="center" width="490" src="https://github-stats-extended.vercel.app/api/wakatime?username=Xiaoheizi2023&theme=transparent&hide_border=true&layout=compact&langs_count=22&range=all_time" alt="Xiaoheizi2023 WakaTime Stats" />
+<img align="center" width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BBBQL2021&theme=transparent&hide_border=true&layout=donut-vertical&langs_count=6" alt="BBBQL2021 Top Languages" />
 </p>
 
 <!-- Tech Stack Icons: https://github.com/tandpfun/skill-icons -->
@@ -34,10 +34,9 @@
 
 <!-- Social Links & Profile Views: https://github.com/badges/shields -->
 <p align="center">
-<a href="https://github.com/Xiaoheizi2023"><img src="https://img.shields.io/badge/GitHub-Xiaoheizi2023-blue?logo=github" alt="GitHub" /></a>
+<a href="https://github.com/BBBQL2021"><img src="https://www.google.com/search?q=https://img.shields.io/badge/GitHub-BBBQL2021-blue%3Flogo%3Dgithub" alt="GitHub" /></a>
 <a href="https://blog.csdn.net/Gltu_java"><img src="https://img.shields.io/badge/CSDN-冰万森-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAB+FBMVEUAAABqMy7wroeAUEvuso1vOTNwOzbxt5WKYFyniYm/qKLe3s1sNTBsNjGQVkhvODR6Rj7ip4XutZOCU07wtpXxupnst5eKXFmJXlrwu5qKbWryv6Hzx62gfXuwiYb44tNvODNWNSuKUUbwr4iKUkXwsImCVUZ3Qjt5UkN3QjvwsYtGLSfws454SERyPzp4RD/ws4/ws49xPzvvtI/xtJBPODJ7S0Z7SkXWnIFiTkbVnIGCU0/ps5TxvaDwvqGSaWWSaGiOaGSTb2uPamXzx7HxyrCjhHrwrYVqMi3wrITuq4RrMy63eF9jPS/Cg2fupoLqqIHopoDfn3rXlnXAfmSwcluNWkfioHzmkXrihXXccW2zdFypbFehZlKFWUVzSTlwSTh7QThuNS9VMyjto4HlpH7ionzjh3bXmXXOkG/Mi22tb1l/UUB9TT15TDxtRzZcNytZNypRMCVPLiTrnn/cnXnZm3fZmHbhgXTddG7IiGvMgGrPY2S2gGK+e2K1dl7CXV6uel28WlqocFika1WnalWdbFOaYk6dYE6SYUySVkaQVUaIVkSCV0OHVEOJTkF4UD2CRTxmQTJaLCZXKyVNKyJJJR9EIx0+IRrTknLffXLabWzZbGzFi2u5emGucFqicVeXaFCSXUp1STpdOy1hNyxdMilXMCfoEl0hAAAAR3RSTlMA/vqLn+7meVAWDgX59/X13LSGgoF7c2hdVlJQLSklEff18/Ly7+zs5ubi4djX1szHxMG5uLSjnZaJhn1pXldEPT05Ny4nGbaUVn8AAAIPSURBVDjLvdNFlxpBEMDxBgLsknX3jbu7e1I1wzC4OyzusO7u7nFPvmYGwr4HWZJc8vI71at/H/rQTf65g3/pReclTX/qj0rKL175fW4ViBCRd0HQWjC/uFGCWaU3i/f3hyLMIXq873alKJVma3oqL8rvTw7Ns+qeALOCuMIEetTsvPBpbpdUsBSk0SMjdGag2ApJzgEBC4qxJdtQJtJDNtuYAjSCvfpMfKeMUslkOp3MoQTwxNLTup4uuyVuSfcqPoTeUfbIicN2JqoDsEW1p9zh6CowIeDXEXIfaMNasHtr+fb1nWXG7fEmGXvT2e2ZlCq4ZqChmVwC46Ar+DYe2dndjAzHk6nEsGx7d+NTPNDvGvTBVXKGMo3ie3/K8n3jm0WT6PK7NTNbm1/Nya4QjvbBOXIZjOPoVK4vmq1mzdwSUKtzGq2VWYwpnTjug2vkAdADiFa12z45EZZ5AVRfwhOTnxPdVsQBit9MiJivkqJ0Vv0x5vig1FOU3jPtcEz7Z7mlil9LOC33TiOiUwEAL139rEvNDQontzpZ95z8VI2IC8BRar16rSI9LXCrarKnWIhogTwWRGHOo2jgoRnA4Ms0ymgA0CKvgeS4y5sC6DAZ5UB19PbJAaZ4ApKn/gjNnXj1xmR63ct1+lg9+UVbJXDknZ1y4FS2Ffgytcch62hN4f/T3lhzgFPV2E7+qx9xsqq+PsbsOwAAAABJRU5ErkJggg==" alt="CSDN" /></a>
 <a href="https://space.bilibili.com/503582027"><img src="https://img.shields.io/badge/哔哩哔哩-冰万森-pink?logo=bilibili" alt="Bilibili" /></a>
-<img src="https://img.shields.io/badge/QQ-1308379226-green?logo=tencentqq" alt="QQ" />
 <!-- Profile Views Counter: https://github.com/antonkomarev/github-profile-views-counter -->
 <img src="https://komarev.com/ghpvc/?username=BBBQL2021&abbreviated=true&color=yellow" alt="Profile Views" />
 </p>
